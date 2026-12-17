@@ -1,0 +1,77 @@
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+import { ThemeProvider } from "@/components/ThemeProvider";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+export const viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#080D1A" },
+    { media: "(prefers-color-scheme: light)", color: "#FFFFFF" },
+  ],
+  width: "device-width",
+  initialScale: 1,
+};
+
+export const metadata = {
+  title:
+    "ANAS DEVELOPER | Anas K — Freelance Full-Stack Web Developer (Next.js, React, E-commerce)",
+  description:
+    "Anas K (ANAS DEVELOPER) is a Freelance Full-Stack Web Developer from India building modern e-commerce platforms, custom admin dashboards, and business websites for clients in Kerala, India, UAE, and internationally.",
+  keywords: [
+    "Freelance Web Developer",
+    "E-commerce Website Developer",
+    "React Developer",
+    "Next.js Developer",
+    "Admin Dashboard Developer",
+    "Full-Stack Web Developer India",
+    "Freelance Web Developer Kerala",
+    "Web Developer UAE",
+    "ANAS DEVELOPER",
+    "Anas K",
+    "ELEZIO",
+  ],
+  authors: [{ name: "Anas K" }],
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    title: "ANAS DEVELOPER | Freelance Full-Stack Web Developer",
+    description:
+      "Building Modern Websites That Help Businesses Grow. E-commerce platforms, custom admin dashboards, and modern business websites.",
+    siteName: "ANAS DEVELOPER",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ANAS DEVELOPER | Freelance Full-Stack Web Developer",
+    description:
+      "Building Modern Websites That Help Businesses Grow. Available for freelance projects.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-full flex flex-col selection:bg-[#2563EB]/30 selection:text-[#60A5FA]">
+        <ThemeProvider>{children}</ThemeProvider>
+      </body>
+    </html>
+  );
+}
