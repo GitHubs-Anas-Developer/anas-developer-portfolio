@@ -25,9 +25,9 @@ export const viewport = {
 
 export const metadata = {
   title:
-    "ANAS DEVELOPER | Anas K — Freelance Full-Stack Web Developer (Next.js, React, E-commerce)",
+    "ANAS DEVELOPER | Anas — Freelance Full Stack Web Developer (Next.js, React, E-commerce)",
   description:
-    "Anas K (ANAS DEVELOPER) is a Freelance Full-Stack Web Developer from India building modern e-commerce platforms, custom admin dashboards, and business websites for clients in Kerala, India, UAE, and internationally.",
+    "Anas (ANAS DEVELOPER) is a Freelance Full Stack Web Developer from India building modern e-commerce platforms, custom admin dashboards, and business websites for clients in Kerala, India, UAE, and internationally.",
   keywords: [
     "Freelance Web Developer",
     "E-commerce Website Developer",
@@ -38,21 +38,21 @@ export const metadata = {
     "Freelance Web Developer Kerala",
     "Web Developer UAE",
     "ANAS DEVELOPER",
-    "Anas K",
+    "Anas",
     "ELEZIO",
   ],
-  authors: [{ name: "Anas K" }],
+  authors: [{ name: "Anas" }],
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "ANAS DEVELOPER | Freelance Full-Stack Web Developer",
+    title: "ANAS DEVELOPER | Freelance Full Stack Web Developer",
     description:
       "Building Modern Websites That Help Businesses Grow. E-commerce platforms, custom admin dashboards, and modern business websites.",
     siteName: "ANAS DEVELOPER",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ANAS DEVELOPER | Freelance Full-Stack Web Developer",
+    title: "ANAS DEVELOPER | Freelance Full Stack Web Developer",
     description:
       "Building Modern Websites That Help Businesses Grow. Available for freelance projects.",
   },

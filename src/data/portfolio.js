@@ -12,8 +12,8 @@ export const CONFIGURED_EMAIL =
 
 export const BRAND_INFO = {
   brandName: "ANAS DEVELOPER",
-  displayName: "Anas K",
-  role: "Freelance Full-Stack Web Developer",
+  displayName: "Anas",
+  role: "Freelance Full Stack Web Developer",
   country: "India",
   markets: ["Kerala", "India", "UAE", "International"],
   whatsappDisplay: "+91 8137059625",

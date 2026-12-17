@@ -43,12 +43,12 @@ export function About() {
               </div>
 
               <h3 className="mt-3 text-xl font-semibold text-slate-900 dark:text-[#F8FAFC]">
-                Anas K — End-to-End Web Engineering
+                Anas — End-to-End Web Engineering
               </h3>
 
               <div className="mt-4 space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300 sm:text-base">
                 <p>
-                  I&apos;m Anas K, an independent Full-Stack Web Developer based
+                  I&apos;m Anas, an independent Full Stack Web Developer based
                   in India. I partner with business owners, startups, and
                   growing brands to turn ideas into fast, dependable web
                   applications.

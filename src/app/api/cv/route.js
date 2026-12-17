@@ -53,9 +53,9 @@ export async function GET() {
     : "Email username: anasfsdeveloper";
 
   const pdfBuffer = buildMinimalPdf([
-    { text: "ANAS DEVELOPER (Anas K)", size: 20, bold: true },
+    { text: "ANAS DEVELOPER (Anas)", size: 20, bold: true },
     {
-      text: "Freelance Full-Stack Web Developer | India",
+      text: "Freelance Full Stack Web Developer | India",
       size: 11,
     },
     {

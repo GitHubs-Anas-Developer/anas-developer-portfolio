@@ -131,7 +131,7 @@ export function Hero() {
                     {"\n"}
                     {"  "}name:{" "}
                     <span className="text-emerald-600 dark:text-emerald-400">
-                      &quot;Anas K&quot;
+                      &quot;Anas&quot;
                     </span>
                     ,{"\n"}
                     {"  "}location:{" "}
