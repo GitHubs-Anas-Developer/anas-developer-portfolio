@@ -74,12 +74,13 @@ export function Navbar() {
           </button>
 
           <a
-            href="/api/cv"
-            download="Anas-Developer-CV.pdf"
+            href="/Anas-Resume.pdf"
+            download="Anas-Resume.pdf"
+            aria-label="Download Anas Resume PDF"
             className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2 text-sm font-medium text-white shadow-md shadow-[#2563EB]/25 transition-all hover:bg-[#1d4ed8] active:scale-[0.98]"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
-            <span>Download CV</span>
+            <span>Download Resume</span>
           </a>
         </div>
 
@@ -128,13 +129,14 @@ export function Navbar() {
             ))}
             <div className="pt-3 border-t border-slate-200 dark:border-slate-800">
               <a
-                href="/api/cv"
-                download="Anas-Developer-CV.pdf"
+                href="/Anas-Resume.pdf"
+                download="Anas-Resume.pdf"
+                aria-label="Download Anas Resume PDF"
                 onClick={handleLinkClick}
                 className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-medium text-white shadow-md shadow-[#2563EB]/25"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />
-                <span>Download CV</span>
+                <span>Download Resume</span>
               </a>
             </div>
           </nav>

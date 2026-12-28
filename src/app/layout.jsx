@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { BRAND_INFO, SITE_URL } from "@/data/portfolio";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,6 +25,10 @@ export const viewport = {
 };
 
 export const metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: "/",
+  },
   title:
     "ANAS DEVELOPER | Anas — Freelance Full Stack Web Developer (Next.js, React, E-commerce)",
   description:
@@ -40,11 +45,13 @@ export const metadata = {
     "ANAS DEVELOPER",
     "Anas",
     "ELEZIO",
+    "CASHFLOW",
   ],
-  authors: [{ name: "Anas" }],
+  authors: [{ name: "Anas", url: SITE_URL }],
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: SITE_URL,
     title: "ANAS DEVELOPER | Freelance Full Stack Web Developer",
     description:
       "Building Modern Websites That Help Businesses Grow. E-commerce platforms, custom admin dashboards, and modern business websites.",
@@ -62,6 +69,31 @@ export const metadata = {
   },
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: BRAND_INFO.displayName,
+  alternateName: BRAND_INFO.brandName,
+  jobTitle: BRAND_INFO.role,
+  url: SITE_URL,
+  sameAs: [BRAND_INFO.githubProfileUrl],
+  address: {
+    "@type": "PostalAddress",
+    addressCountry: BRAND_INFO.country,
+  },
+  knowsAbout: [
+    "Next.js",
+    "React.js",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Tailwind CSS",
+    "E-commerce Development",
+    "Admin Dashboard Development",
+  ],
+};
+
 export default function RootLayout({ children }) {
   return (
     <html
@@ -70,6 +102,16 @@ export default function RootLayout({ children }) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col selection:bg-[#2563EB]/30 selection:text-[#60A5FA]">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-[#2563EB] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

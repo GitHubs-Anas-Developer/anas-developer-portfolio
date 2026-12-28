@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   AlertCircle,
   CheckCircle2,
+  Download,
   Loader2,
   Mail,
   MapPin,
@@ -13,6 +14,7 @@ import {
 import { GithubIcon } from "@/components/BrandIcons";
 import {
   BRAND_INFO,
+  CUSTOM_WEB_SOLUTIONS,
   PROJECT_BUDGETS,
   SERVICES,
   WHATSAPP_URL,
@@ -102,8 +104,8 @@ export function Contact() {
 
   const emailHref = BRAND_INFO.emailAddress
     ? `mailto:${BRAND_INFO.emailAddress}?subject=${encodeURIComponent(
-        "Project Inquiry — ANAS DEVELOPER"
-      )}`
+      "Project Inquiry — ANAS DEVELOPER"
+    )}`
     : "#inquiry-form";
 
   return (
@@ -249,11 +251,20 @@ export function Contact() {
                     }
                     className="mt-2 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 focus:border-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 dark:border-slate-700 dark:bg-[#080D1A] dark:text-[#F8FAFC]"
                   >
-                    {SERVICES.map((svc) => (
-                      <option key={svc.id} value={svc.title}>
-                        {svc.title}
-                      </option>
-                    ))}
+                    <optgroup label="Core Services">
+                      {SERVICES.map((svc) => (
+                        <option key={svc.id} value={svc.title}>
+                          {svc.title}
+                        </option>
+                      ))}
+                    </optgroup>
+                    <optgroup label="Custom Web Application Development">
+                      {CUSTOM_WEB_SOLUTIONS.map((sol) => (
+                        <option key={sol.id} value={sol.title}>
+                          {sol.title}
+                        </option>
+                      ))}
+                    </optgroup>
                     <option value="Other / Custom Project">
                       Other / Custom Project
                     </option>
@@ -445,6 +456,16 @@ export function Contact() {
                         GitHubs-Anas-Developer
                       </p>
                     </div>
+                  </a>
+
+                  <a
+                    href="/Anas-Resume.pdf"
+                    download="Anas-Resume.pdf"
+                    aria-label="Download Anas Resume PDF"
+                    className="flex items-center justify-center gap-2 rounded-xl border border-[#2563EB]/30 bg-[#2563EB]/10 p-3.5 text-sm font-semibold text-[#2563EB] transition-colors hover:bg-[#2563EB] hover:text-white dark:border-[#60A5FA]/30 dark:text-[#60A5FA] dark:hover:bg-[#2563EB] dark:hover:text-white"
+                  >
+                    <Download className="h-4 w-4" aria-hidden="true" />
+                    <span>Download Resume (PDF)</span>
                   </a>
                 </div>
               </div>

@@ -10,6 +10,15 @@ const MAX_REQUESTS = 5;
 
 function isRateLimited(ip) {
   const now = Date.now();
+
+  if (rateLimitMap.size > 200) {
+    for (const [key, value] of rateLimitMap.entries()) {
+      if (now - value.windowStart > WINDOW_MS) {
+        rateLimitMap.delete(key);
+      }
+    }
+  }
+
   const entry = rateLimitMap.get(ip);
 
   if (!entry || now - entry.windowStart > WINDOW_MS) {

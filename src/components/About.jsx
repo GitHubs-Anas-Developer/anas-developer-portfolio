@@ -64,10 +64,10 @@ export function About() {
 
               <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200 pt-6 dark:border-slate-800">
                 <a
-                  href="#elezio-case-study"
+                  href="#case-studies"
                   className="inline-flex items-center rounded-lg bg-[#2563EB]/10 px-4 py-2 text-sm font-medium text-[#2563EB] transition-colors hover:bg-[#2563EB]/20 dark:text-[#60A5FA]"
                 >
-                  Read ELEZIO Case Study
+                  View Case Studies
                 </a>
                 <a
                   href="#contact"

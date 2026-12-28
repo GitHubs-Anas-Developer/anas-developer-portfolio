@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   Database,
+  Download,
   Globe,
   Layers,
   MessageCircle,
@@ -86,6 +87,18 @@ export function Hero() {
               >
                 <span>View My Projects</span>
               </a>
+
+              <motion.a
+                href="/Anas-Resume.pdf"
+                download="Anas-Resume.pdf"
+                aria-label="Download Anas Resume PDF"
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.98 }}
+                className="inline-flex items-center gap-2 rounded-xl border border-[#2563EB]/30 bg-white px-5 py-3 text-sm font-semibold text-[#2563EB] shadow-sm transition-colors hover:border-[#2563EB] hover:bg-[#2563EB]/5 dark:border-[#60A5FA]/30 dark:bg-[#101827] dark:text-[#60A5FA] dark:hover:border-[#60A5FA]"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" />
+                <span>Download Resume</span>
+              </motion.a>
 
               <a
                 href={WHATSAPP_URL}
